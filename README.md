@@ -1,16 +1,22 @@
-## Hi there 👋
+# 안녕하세요, 202503783 최현성입니다!
 
-<!--
-**hviisxn/hviisxn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+컴퓨터공학을 공부하고 있어요.
+요즘은 객체지향 수업이나 다른 전공 수업을 통해 프로그래밍 기초를 배우고 있습니다.
 
-Here are some ideas to get you started:
+저는 드럼과 축구, 음악 듣기, 러닝, 영화 보기, 기록하기, 카페 가기, 볼링 치기 등 좋아하는 게 많아요.
+특히 제일 좋아하는 건 친구들과 풋살하는 거예요.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 요즘 일상
+요즘은 온라인 쇼핑몰에서 알바를 하고 있어요.
+포토샵으로 상품 상세페이지 작업을 하고, 상품을 등록하거나 편집하는 일을 해요.
+
+그동안 카페, 고깃집, 제약회사, 라멘집, 빵집, 행사스태프 등 다양한 일을 해봤는데,
+이번에는 대표님과 나누는 대화들이 특히 기억에 많이 남는 것 같아요.
+
+쇼핑몰에 관한, 그리고 그것을 운영하는 이야기를 듣다 보면 '경영'을 배우는 기분이 들어요.
+특히 대표님이 직원 한 사람 한 사람과의 관계를 소중하게 여기시는 걸 보면서
+대표님이 정말 '마음에서 출발하는 경영'을 하고 계시구나가 느껴졌어요.
+저도 언젠가 누군가와 함께 일하는 팀을 이끌게 된다면, 지금 대표님과 나눈 대화를 꼭 기억하고 싶어요.
+
+## 개인 페이지
+[객체지향 공부 노트 보기](https://hviisxn.github.io/)
